@@ -1,0 +1,3 @@
+# This is a repo to demonstrate the use of gas-fake serve
+
+This is an Apps Script Add-on called ChordSnip. It's an example project to demonstrate the functionality of the gas-fake project and specifically the serve command to emulate Apps Script webapps and UI with the server side code executing in node.js. You can find the gas-fakes project at [https://github.com/mcpher/gas-fakes](https://github.com/mcpher/gas-fakes) and read about local development enablement.
