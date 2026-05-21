@@ -12,6 +12,28 @@
       "skipFiles": [
         "<node_internals>/**"
       ]
+    }, {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug DogLibs",
+      "runtimeExecutable": "gas-fakes",
+      "runtimeArgs": ["serve", "doglib.js"],
+      "cwd": "${workspaceFolder}/webapp",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    }, {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug DogUI",
+      "runtimeExecutable": "gas-fakes",
+      "runtimeArgs": ["serve", "dogui.js"],
+      "cwd": "${workspaceFolder}/webapp",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
     }
   ]
 }
