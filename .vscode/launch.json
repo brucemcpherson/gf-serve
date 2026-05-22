@@ -4,15 +4,24 @@
     {
       "type": "node",
       "request": "launch",
+      "name": "Debug sankeysnip",
+      "runtimeExecutable": "gas-fakes",
+      "runtimeArgs": ["serve", "localserve.js", "-m", "addon"],
+      "cwd": "${workspaceFolder}/sankeysnip-gas-fakes-redux",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
       "name": "Debug Chordsnip",
       "runtimeExecutable": "gas-fakes",
       "runtimeArgs": ["serve", "localserve.js", "-m", "addon"],
       "cwd": "${workspaceFolder}/chordsnip-gas-fakes-redux",
       "console": "integratedTerminal",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    }, {
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
       "type": "node",
       "request": "launch",
       "name": "Debug DogLibs",
@@ -20,10 +29,9 @@
       "runtimeArgs": ["serve", "doglib.js"],
       "cwd": "${workspaceFolder}/webapp",
       "console": "integratedTerminal",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    }, {
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
       "type": "node",
       "request": "launch",
       "name": "Debug DogUI",
@@ -31,9 +39,7 @@
       "runtimeArgs": ["serve", "dogui.js"],
       "cwd": "${workspaceFolder}/webapp",
       "console": "integratedTerminal",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
+      "skipFiles": ["<node_internals>/**"]
     }
   ]
 }

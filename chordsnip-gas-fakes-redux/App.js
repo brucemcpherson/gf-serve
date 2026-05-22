@@ -49,5 +49,3 @@ var App = (function startApp (app) {
   
   return app;
 })(App || {});
-
-export { App }

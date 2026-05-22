@@ -1137,4 +1137,4 @@ var Chord = (function (ns) {
 
   return ns;
 })(Chord || {});
-export { Chord };
+

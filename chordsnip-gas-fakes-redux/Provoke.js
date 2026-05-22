@@ -40,11 +40,7 @@ var Provoke =(function (ns) {
     
   };
   
-  
   return ns;
   
 })(Provoke || {});
 
-
-
-export { Provoke };

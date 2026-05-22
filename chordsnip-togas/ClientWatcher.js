@@ -37,7 +37,7 @@ var ClientWatcher = (function (ns) {
     // default settings for a Watcher request
     var watch = ChordUtils.vanMerge([
       {
-        pollFrequency: 2500, // if this is 0, then polling is not done, and it needs self.poke()
+        pollFrequency: 5000, // if this is 0, then polling is not done, and it needs self.poke()
         id: "", // Watcher id
         pollVisibleOnly: true, // just poll if the page is actually visible
         rules: {

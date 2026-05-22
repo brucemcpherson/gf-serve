@@ -5,9 +5,16 @@
  * @param {Object} e The event parameter for a simple onOpen trigger.
  */
 function onOpen(e) {
-  SpreadsheetApp.getUi()
-      .createAddonMenu()
-      .addItem('Create Chord Chart', 'showChordSnip')
+  // when testing to a container bound it can be easier to start off testing as a menu instead of all the addon stuff
+  const TESTASMENU  = true
+  const ui = SpreadsheetApp.getUi()
+  let menu = null
+    if (TESTASMENU) {
+      menu = ui.createMenu('Chord Snip')
+    } else {
+      menu = ui.createAddonMenu()
+    }
+      menu.addItem('Create Chord Chart', 'showChordSnip')
       .addToUi();
 }
 

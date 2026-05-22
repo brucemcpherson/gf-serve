@@ -17,6 +17,6 @@ var Image = (function(image) {
   return image;
 }) (Image || {});
 
-export { Image };
 
 
+export {Image }
