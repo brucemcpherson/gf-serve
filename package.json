@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@mcpher/gas-fakes": "^2.5.2"
+    "@mcpher/gas-fakes": "^2.5.3"
   },
   "type": "module"
 }

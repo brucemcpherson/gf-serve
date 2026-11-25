@@ -1,0 +1,38 @@
+[2026-11-25T14:37:15.480Z] Starting oMLX MCP Server...
+[2026-11-25T14:37:15.480Z] Configuration: URL=http://localhost:8000/v1, MODEL=gemma-4-e4b-it-OptiQ-4bit, LOG=/Users/brucemcpherson/Documents/repos/gf-serve/gasmess/omlx_mcp.log
+[2026-11-25T14:37:15.484Z] Received: {"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":{"io.modelcontextprotocol/clientCapabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}},"io.modelcontextprotocol/clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"io.modelcontextprotocol/protocolVersion":"2026-07-28"}}}
+[2026-11-25T14:37:15.484Z] Sending: {"jsonrpc":"2.0","id":1,"error":{"code":-32601,"message":"Method not found: server/discover"}}
+[2026-11-25T14:37:15.485Z] Received: {"jsonrpc":"2.0","id":2,"method":"initialize","params":{"clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"protocolVersion":"2025-11-25","capabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}}}}
+[2026-11-25T14:37:15.485Z] Sending: {"jsonrpc":"2.0","id":2,"result":{"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"omlx-mcp","version":"1.0.0"}}}
+[2026-11-25T14:37:15.485Z] Received: {"jsonrpc":"2.0","method":"notifications/initialized","params":{}}
+[2026-11-25T14:37:15.485Z] Initialized notification received
+[2026-11-25T14:37:15.485Z] Received: {"jsonrpc":"2.0","id":3,"method":"tools/list","params":{}}
+[2026-11-25T14:37:15.485Z] Sending: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"query_local_model","description":"Send a prompt or coding instruction to the locally running oMLX model and get its response.","inputSchema":{"type":"object","properties":{"prompt":{"type":"string","description":"The prompt or instruction to send to the local model."}},"required":["prompt"]}}]}}
+[2026-11-25T14:37:15.543Z] Starting oMLX MCP Server...
+[2026-11-25T14:37:15.545Z] Configuration: URL=http://localhost:8000/v1, MODEL=gemma-4-e4b-it-OptiQ-4bit, LOG=/Users/brucemcpherson/Documents/repos/gf-serve/gasmess/omlx_mcp.log
+[2026-11-25T14:37:15.548Z] Received: {"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":{"io.modelcontextprotocol/clientCapabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}},"io.modelcontextprotocol/clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"io.modelcontextprotocol/protocolVersion":"2026-07-28"}}}
+[2026-11-25T14:37:15.548Z] Sending: {"jsonrpc":"2.0","id":1,"error":{"code":-32601,"message":"Method not found: server/discover"}}
+[2026-11-25T14:37:15.549Z] Received: {"jsonrpc":"2.0","id":2,"method":"initialize","params":{"clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"protocolVersion":"2025-11-25","capabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}}}}
+[2026-11-25T14:37:15.549Z] Sending: {"jsonrpc":"2.0","id":2,"result":{"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"omlx-mcp","version":"1.0.0"}}}
+[2026-11-25T14:37:15.550Z] Received: {"jsonrpc":"2.0","method":"notifications/initialized","params":{}}
+[2026-11-25T14:37:15.550Z] Initialized notification received
+[2026-11-25T14:37:15.550Z] Received: {"jsonrpc":"2.0","id":3,"method":"tools/list","params":{}}
+[2026-11-25T14:37:15.551Z] Sending: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"query_local_model","description":"Send a prompt or coding instruction to the locally running oMLX model and get its response.","inputSchema":{"type":"object","properties":{"prompt":{"type":"string","description":"The prompt or instruction to send to the local model."}},"required":["prompt"]}}]}}
+[2026-11-25T14:37:15.633Z] Starting oMLX MCP Server...
+[2026-11-25T14:37:15.636Z] Configuration: URL=http://localhost:8000/v1, MODEL=gemma-4-e4b-it-OptiQ-4bit, LOG=/Users/brucemcpherson/Documents/repos/gf-serve/gasmess/omlx_mcp.log
+[2026-11-25T14:37:15.643Z] Received: {"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":{"io.modelcontextprotocol/clientCapabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}},"io.modelcontextprotocol/clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"io.modelcontextprotocol/protocolVersion":"2026-07-28"}}}
+[2026-11-25T14:37:15.643Z] Sending: {"jsonrpc":"2.0","id":1,"error":{"code":-32601,"message":"Method not found: server/discover"}}
+[2026-11-25T14:37:15.647Z] Received: {"jsonrpc":"2.0","id":2,"method":"initialize","params":{"clientInfo":{"name":"antigravity-client","version":"v1.0.0"},"protocolVersion":"2025-11-25","capabilities":{"extensions":{"com.google.antigravity/ui":{"entrypoints":["aux_pane","global","file"]},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"]}},"elicitation":{"form":{},"url":{}}}}}
+[2026-11-25T14:37:15.648Z] Sending: {"jsonrpc":"2.0","id":2,"result":{"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"omlx-mcp","version":"1.0.0"}}}
+[2026-11-25T14:37:15.650Z] Received: {"jsonrpc":"2.0","method":"notifications/initialized","params":{}}
+[2026-11-25T14:37:15.650Z] Initialized notification received
+[2026-11-25T14:37:15.650Z] Received: {"jsonrpc":"2.0","id":3,"method":"tools/list","params":{}}
+[2026-11-25T14:37:15.651Z] Sending: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"query_local_model","description":"Send a prompt or coding instruction to the locally running oMLX model and get its response.","inputSchema":{"type":"object","properties":{"prompt":{"type":"string","description":"The prompt or instruction to send to the local model."}},"required":["prompt"]}}]}}
+[2026-11-25T14:37:16.959Z] Starting oMLX MCP Server...
+[2026-11-25T14:37:16.960Z] Configuration: URL=http://localhost:8000/v1, MODEL=gemma-4-e4b-it-OptiQ-4bit, LOG=/Users/brucemcpherson/Documents/repos/gf-serve/gasmess/omlx_mcp.log
+[2026-11-25T14:37:16.963Z] Received: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{"roots":{"listChanged":true}},"clientInfo":{"name":"gemini-cli-mcp-client","version":"unknown"}},"jsonrpc":"2.0","id":0}
+[2026-11-25T14:37:16.963Z] Sending: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"omlx-mcp","version":"1.0.0"}}}
+[2026-11-25T14:37:16.968Z] Received: {"method":"notifications/initialized","jsonrpc":"2.0"}
+[2026-11-25T14:37:16.969Z] Initialized notification received
+[2026-11-25T14:37:16.970Z] Received: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":1}
+[2026-11-25T14:37:16.970Z] Sending: {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"query_local_model","description":"Send a prompt or coding instruction to the locally running oMLX model and get its response.","inputSchema":{"type":"object","properties":{"prompt":{"type":"string","description":"The prompt or instruction to send to the local model."}},"required":["prompt"]}}]}}
